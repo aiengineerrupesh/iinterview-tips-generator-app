@@ -2,7 +2,7 @@
 
 An AI-powered web app that generates **personalized interview preparation tips** based on the job role, company, and the candidate's self-assessed strengths and weaknesses — built with **Streamlit**, **LangChain**, and **OpenAI GPT-4o-mini**.
 
-🔗 Live Demo: _[add your deployed link here after deployment]_
+🔗 Live Demo: _[https://interview-tips-generator-app-mrmu3kwj9cxxv5s8qsyjx2.streamlit.app/]_
 
 ---
 
